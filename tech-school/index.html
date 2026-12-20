@@ -13,7 +13,7 @@
   <div class="utility-bar" style="justify-content: space-between;">
     <a href="../index.html" style="font-weight: bold;">← Back to District (Apex CTI)</a>
     <div style="display: flex; gap: 16px; align-items: center;">
-      <a href="../index.html#schools">Our Schools</a>
+      <a href="../about/index.html#schools">Our Schools</a>
       <a href="../admissions/index.html" class="btn-apply">Apply Today!</a>
     </div>
   </div>
@@ -25,22 +25,80 @@
 
   <nav>
     <a href="index.html">Home</a>
-    <a href="#about">About Us</a>
-    <a href="../admissions/index.html">Admissions</a>
-    <a href="#programs">HS Programs</a>
-    <a href="#students">Students</a>
-    <a href="#parents">Parents</a>
-    <a href="#staff">Staff</a>
+
+    <div class="dropdown">
+      <a href="#about">About Us ▾</a>
+      <div class="dropdown-menu">
+        <a href="#about">Who We Are</a>
+        <a href="#about">Business Partnerships</a>
+        <a href="#about">Testimonials</a>
+        <a href="#about">District Calendar</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="../admissions/index.html">Admissions ▾</a>
+      <div class="dropdown-menu">
+        <a href="../admissions/index.html">General Information</a>
+        <a href="../admissions/index.html#apply">Apply Here</a>
+        <a href="#staff">Admissions Staff</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="#programs">HS Programs ▾</a>
+      <div class="dropdown-menu">
+        <a href="#health">Allied Health &amp; Healthcare</a>
+        <a href="#trades">Automotive &amp; Diesel Tech</a>
+        <a href="#trades">Construction, Electrical &amp; HVAC</a>
+        <a href="#health">Cosmetology &amp; Culinary Arts</a>
+        <a href="#stem">Networking &amp; Cybersecurity</a>
+        <a href="#stem">EMT, Fire &amp; Law Enforcement</a>
+        <a href="#trades">Manufacturing &amp; Welding</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="#students">Students ▾</a>
+      <div class="dropdown-menu">
+        <a href="#students">School Calendars</a>
+        <a href="../apprenticeship/index.html">Apprenticeship</a>
+        <a href="#students">Clubs &amp; Work-Based Learning</a>
+        <a href="#students">Counseling &amp; Parking Permits</a>
+        <a href="#students">Student Handbook &amp; Policies</a>
+        <a href="#students">Alumni Transcript Requests</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="#parents">Parents ▾</a>
+      <div class="dropdown-menu">
+        <a href="#parents">Forms &amp; Documents</a>
+        <a href="#parents">HIB Information / Complaints</a>
+        <a href="#parents">Parent Gradebook Portal</a>
+        <a href="#parents">Staff &amp; Faculty Directory</a>
+      </div>
+    </div>
+
+    <div class="dropdown">
+      <a href="#staff">Staff ▾</a>
+      <div class="dropdown-menu">
+        <a href="#staff">Staff Webmail &amp; Gradebook</a>
+        <a href="#staff">Attendance &amp; Time Sheet</a>
+        <a href="#staff">Technology HelpDesk &amp; SOS</a>
+        <a href="#staff">Important Staff Forms</a>
+      </div>
+    </div>
+
     <a href="../resources/index.html">Community Resources</a>
     <a href="#contact">Contact Us</a>
   </nav>
-
   <main class="container" id="programs">
-    <h2>High School Career &amp; Technical Programs (24 Tracks)</h2>
-    <p>Explore our shared-time technical pathways for high school juniors and seniors.</p>
+    <h2 id="about">High School Career &amp; Technical Programs (24 Tracks)</h2>
+    <p>Shared-time career and technical pathways preparing high school juniors and seniors for industry credentials, apprenticeships, and college credit.</p>
 
     <div class="grid-3">
-      <div class="card">
+      <div class="card" id="health">
         <h3>Health, Culinary &amp; Service</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
           <li>Allied Health &amp; Healthcare Science</li>
@@ -52,7 +110,7 @@
         </ul>
       </div>
 
-      <div class="card">
+      <div class="card" id="trades">
         <h3>Trades, Manufacturing &amp; Auto</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
           <li>Advanced Manufacturing &amp; Aeronautical</li>
@@ -63,7 +121,7 @@
         </ul>
       </div>
 
-      <div class="card">
+      <div class="card" id="stem">
         <h3>STEM, Design &amp; Public Safety</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
           <li>3D Computer Animation &amp; Graphic Design</li>
@@ -82,29 +140,29 @@
         <h3>Student Portal &amp; Links</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
           <li><a href="../documents/program-guide.html">2027–2028 Program Selection Guide</a></li>
-          <li><a href="#">School Calendars &amp; Parking Permits</a></li>
-          <li><a href="#">Clubs, Activities &amp; Work-Based Learning</a></li>
-          <li><a href="#">Alumni Transcript Requests</a></li>
+          <li><a href="#students">School Calendars &amp; Parking Permits</a></li>
+          <li><a href="#students">Clubs, Activities &amp; Work-Based Learning</a></li>
+          <li><a href="#students">Alumni Transcript Requests</a></li>
         </ul>
       </div>
 
       <div class="card" id="parents">
         <h3>Parent Resources</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
-          <li><a href="#">Student Information Portal</a></li>
+          <li><a href="#parents">Student Information Portal</a></li>
           <li><a href="../resources/index.html#forms">Forms, Policies &amp; Handbooks</a></li>
-          <li><a href="#">Staff &amp; Faculty Directory</a></li>
-          <li><a href="#">HIB Reporting &amp; Support Services</a></li>
+          <li><a href="#parents">Staff &amp; Faculty Directory</a></li>
+          <li><a href="#parents">HIB Reporting &amp; Support Services</a></li>
         </ul>
       </div>
 
       <div class="card" id="staff">
         <h3>Staff Quick Links</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
-          <li><a href="#">Staff Webmail &amp; Gradebook</a></li>
-          <li><a href="#">Attendance &amp; Leave Portal</a></li>
-          <li><a href="#">Technology HelpDesk &amp; Work Orders</a></li>
-          <li><a href="#">Important Staff Forms</a></li>
+          <li><a href="#staff">Staff Webmail &amp; Gradebook</a></li>
+          <li><a href="#staff">Attendance &amp; Leave Portal</a></li>
+          <li><a href="#staff">Technology HelpDesk &amp; Work Orders</a></li>
+          <li><a href="#staff">Important Staff Forms</a></li>
         </ul>
       </div>
     </div>
