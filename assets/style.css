@@ -20,8 +20,20 @@ body { font-family: Arial, sans-serif; background: var(--bg-light); color: var(-
 header { background: var(--primary); color: var(--white); padding: 20px 40px; }
 header h1 { font-size: 1.6rem; }
 nav { background: #163a5f; padding: 0 40px; display: flex; flex-wrap: wrap; gap: 24px; }
-nav a { color: var(--white); text-decoration: none; padding: 12px 0; font-size: 0.95rem; font-weight: bold; }
+nav a { color: var(--white); text-decoration: none; padding: 12px 0; font-size: 0.95rem; font-weight: bold; display: inline-block; }
 nav a:hover { color: #7dd3fc; }
+
+/* Dropdown Submenus */
+.dropdown { position: relative; }
+.dropdown-menu {
+  display: none; position: absolute; top: 100%; left: 0;
+  background: var(--primary); min-width: 240px; border-radius: 0 0 6px 6px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 100; padding: 6px 0;
+}
+.dropdown-menu a { display: block; padding: 9px 16px; font-size: 0.88rem; font-weight: normal; border-bottom: 1px solid #1e3a5f; }
+.dropdown-menu a:last-child { border-bottom: none; }
+.dropdown-menu a:hover { background: #1e4670; color: #7dd3fc; }
+.dropdown:hover .dropdown-menu, .dropdown:focus-within .dropdown-menu { display: block; }
 
 /* Page Container & Cards */
 .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
