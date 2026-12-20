@@ -1,0 +1,39 @@
+const SITE_PAGES = [
+  { title: "Adult & Continuing Education", url: "programs/adult-ed.html" },
+  { title: "Apex Career & Technical School", url: "programs/tech-school.html" },
+  { title: "Biomedical Sciences Academy", url: "programs/biomedical.html" },
+  { title: "Computer Science & Engineering", url: "programs/compsci.html" },
+  { title: "Environmental Sustainability", url: "programs/environmental.html" },
+  { title: "School of Performing Arts", url: "programs/performing-arts.html" },
+  { title: "Admissions & Enrollment Guide", url: "admissions/index.html" },
+  { title: "2027–2028 Program Selection Guide", url: "documents/program-guide.html" },
+  { title: "About Apex CTI & Campuses", url: "about/index.html" },
+  { title: "District Office, Board & Policies", url: "district/index.html" },
+  { title: "Registered Apprenticeship", url: "apprenticeship/index.html" },
+  { title: "Student & Community Resources", url: "resources/index.html" },
+  { title: "Contact & Campus Directions", url: "contact/index.html" }
+];
+
+function runSiteSearch() {
+  const input = document.getElementById("siteSearchInput");
+  const resultsBox = document.getElementById("siteSearchResults");
+  if (!input || !resultsBox) return;
+
+  const query = input.value.trim().toLowerCase();
+  if (!query) {
+    resultsBox.style.display = "none";
+    return;
+  }
+
+  const matches = SITE_PAGES.filter(p => p.title.toLowerCase().includes(query));
+  resultsBox.innerHTML = matches.length
+    ? matches.map(m => `<a href="${m.url}" style="display:block;padding:8px 12px;color:#0f2942;text-decoration:none;border-bottom:1px solid #e5e7eb;">${m.title}</a>`).join("")
+    : `<div style="padding:8px 12px;color:#6b7280;">No matching pages found</div>`;
+  resultsBox.style.display = "block";
+}
+
+function googleTranslateElementInit() {
+  if (window.google && google.translate) {
+    new google.translate.TranslateElement({ pageLanguage: "en", layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, "google_translate_element");
+  }
+}
