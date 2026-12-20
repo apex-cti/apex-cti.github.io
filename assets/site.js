@@ -1,6 +1,8 @@
 const SITE_PAGES = [
   { title: "Adult & Continuing Education", url: "programs/adult-ed.html" },
-  { title: "Apex Career & Technical School", url: "programs/tech-school.html" },
+  { title: "Apex Career & Technical School (Sub-Portal)", url: "tech-school/index.html" },
+  { title: "High School Career & Technical Programs (24 Tracks)", url: "tech-school/index.html#programs" },
+  { title: "Tech School Student, Parent & Staff Portals", url: "tech-school/index.html#students" },
   { title: "Biomedical Sciences Academy", url: "programs/biomedical.html" },
   { title: "Computer Science & Engineering", url: "programs/compsci.html" },
   { title: "Environmental Sustainability", url: "programs/environmental.html" },
