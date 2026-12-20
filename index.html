@@ -10,11 +10,15 @@
 
   <div class="alert-bar">Fall enrollment opens September 15. Select Apply Today to start your application.</div>
 
-  <div class="utility-bar">
-    <a href="#">Language</a>
-    <a href="#">Find</a>
+   <div class="utility-bar" style="align-items: center; position: relative;">
+    <div id="google_translate_element"></div>
+    <div style="position: relative;">
+      <input id="siteSearchInput" type="text" placeholder="Search programs &amp; pages..." oninput="runSiteSearch()" style="padding: 4px 10px; border-radius: 4px; border: none; font-size: 0.85rem;">
+      <div id="siteSearchResults" style="display: none; position: absolute; right: 0; top: 100%; background: #ffffff; min-width: 240px; border-radius: 4px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 200;"></div>
+    </div>
     <a href="admissions/index.html" class="btn-apply">Apply Today!</a>
   </div>
+
 
   <header style="display: flex; align-items: center; gap: 16px;">
     <svg viewBox="0 0 64 64" width="52" height="52" aria-hidden="true">
@@ -118,6 +122,8 @@
     </div>
   </footer>
 
+  <script src="assets/site.js"></script>
+  <script src="https://google.com"></script>
 
 </body>
 </html>
