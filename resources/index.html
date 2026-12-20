@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Resources | Apex Career & Technical Institute</title>
+  <title>Resources | Apex Career &amp; Technical Institute</title>
   <link rel="stylesheet" href="../assets/style.css">
 </head>
 <body>
@@ -20,12 +20,48 @@
 
   <nav>
     <a href="../index.html">Home</a>
-    <a href="../about/index.html">About Apex CTI</a>
-    <a href="../admissions/index.html">Admissions</a>
-    <a href="../district/index.html">District Office</a>
+    <div class="dropdown">
+      <a href="../about/index.html">About Apex CTI ▾</a>
+      <div class="dropdown-menu">
+        <a href="../about/index.html#who">Our Mission</a>
+        <a href="../about/index.html#schools">Campus Overview</a>
+        <a href="../about/index.html#north">North Campus</a>
+      </div>
+    </div>
+    <div class="dropdown">
+      <a href="../admissions/index.html">Admissions ▾</a>
+      <div class="dropdown-menu">
+        <a href="../admissions/index.html">Enrollment Guide</a>
+      </div>
+    </div>
+    <div class="dropdown">
+      <a href="../district/index.html">District Office ▾</a>
+      <div class="dropdown-menu">
+        <a href="../district/index.html#superintendent">Superintendent</a>
+        <a href="../district/index.html#board">Board Members</a>
+        <a href="../district/index.html#agendas">Agendas &amp; Minutes</a>
+        <a href="../district/index.html#budget">Annual Budget</a>
+        <a href="../district/index.html#policies">Policies &amp; Notices</a>
+        <a href="../district/index.html#careers">Employment</a>
+      </div>
+    </div>
     <a href="../apprenticeship/index.html">Apprenticeship</a>
-    <a href="index.html">Resources</a>
-    <a href="../contact/index.html">Contact</a>
+    <div class="dropdown">
+      <a href="index.html">Resources ▾</a>
+      <div class="dropdown-menu">
+        <a href="index.html#counseling">Counseling &amp; Services</a>
+        <a href="index.html#yes">Youth Employment</a>
+        <a href="index.html#forms">Student Forms</a>
+        <a href="index.html#foundation">Education Foundation</a>
+      </div>
+    </div>
+    <div class="dropdown">
+      <a href="../contact/index.html">Contact ▾</a>
+      <div class="dropdown-menu">
+        <a href="../contact/index.html#offices">Campus Offices</a>
+        <a href="../contact/index.html#directions">Directions</a>
+      </div>
+    </div>
   </nav>
 
   <main class="container">
@@ -33,30 +69,30 @@
     <p>Explore academic counseling, special services, youth career programs, and downloadable forms for current students and community members.</p>
 
     <div class="grid-3">
-      <div class="card">
+      <div class="card" id="counseling">
         <h3>Counseling &amp; Student Services</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
-          <li><a href="#">School Counseling &amp; College Planning</a></li>
-          <li><a href="#">Special Education &amp; 504 Services</a></li>
-          <li><a href="#">Student Health &amp; Wellness</a></li>
+          <li><a href="#counseling">School Counseling &amp; College Planning</a></li>
+          <li><a href="#counseling">Special Education &amp; 504 Services</a></li>
+          <li><a href="#counseling">Student Health &amp; Wellness</a></li>
         </ul>
       </div>
 
-      <div class="card">
+      <div class="card" id="yes">
         <h3>Youth &amp; Community Programs</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
-          <li><a href="#">Youth Employment Services (YES Program)</a></li>
-          <li><a href="#">Community Employment Opportunities</a></li>
-          <li><a href="#">Apex CTI Education Foundation</a></li>
+          <li><a href="#yes">Youth Employment Services (YES Program)</a></li>
+          <li><a href="#yes">Community Employment Opportunities</a></li>
+          <li id="foundation"><a href="#foundation">Apex CTI Education Foundation</a></li>
         </ul>
       </div>
 
-      <div class="card">
+      <div class="card" id="forms">
         <h3>Forms &amp; Quick Links</h3>
         <ul style="margin-left: 18px; margin-top: 8px;">
-          <li><a href="#">Student &amp; Parent Forms</a></li>
-          <li><a href="#">HIB Incident Reporting Form</a></li>
-          <li><a href="#">Student Accident Insurance</a></li>
+          <li><a href="#forms">Student &amp; Parent Forms</a></li>
+          <li><a href="#forms">HIB Incident Reporting Form</a></li>
+          <li><a href="#forms">Student Accident Insurance</a></li>
         </ul>
       </div>
     </div>
@@ -64,7 +100,7 @@
 
   <footer>
     <div class="container" style="margin-top: 0;">
-      <p><strong>Apex Career &amp; Technical Institute</strong> | 100 Innovation Way, Suite 100 | Equal Opportunity / Affirmative Action Institution</p>
+      <p><strong>Apex Career &amp; Technical Institute</strong> | 100 Innovation Way, Suite 100 | Equal Opportunity Institution</p>
     </div>
   </footer>
 
