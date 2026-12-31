@@ -39,7 +39,7 @@ function googleTranslateElementInit() {
     new google.translate.TranslateElement({ pageLanguage: "en", layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, "google_translate_element");
   }
 }
-const ALERT_FEED_URL = https://script.google.com/macros/s/AKfycbzzRWWr9KoZn20ln-rFWU3gLhGaLaTN7LZShyiyNpo8YEO7SceTDzw6xrOMnHju68k/exec;
+const ALERT_FEED_URL = "https://script.google.com/macros/s/AKfycbyd_P6JatFvZOfsMuzO7y-B7Tobp83yqYnjfEOZZlbB8wviBCZMTqFabqjm27tHLbI/exec";
 
 async function loadLiveAlert() {
   const bar = document.getElementById("topAlertBar");
