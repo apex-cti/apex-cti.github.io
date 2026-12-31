@@ -40,7 +40,7 @@ function googleTranslateElementInit() {
   }
 }
 
-const ALERT_FEED_URL = "https://" + "script." + "google." + "com" + "/macros/s/" + "AKfycbyd_P6JatFvZOfsMuzO7y-B7Tobp83yqYnjfEOZZlbB8wviBCZMTqFabqjm27tHLbI/exec";
+const ALERT_FEED_URL = "https://script.google.com/macros/s/AKfycbyd_P6JatFvZOfsMuzO7y-B7Tobp83yqYnjfEOZZlbB8wviBCZMTqFabqjm27tHLbI/exec";
 
 async function loadLiveAlert() {
   if (!ALERT_FEED_URL.startsWith("http")) return;
