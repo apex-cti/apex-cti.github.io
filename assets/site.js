@@ -39,6 +39,7 @@ function googleTranslateElementInit() {
     new google.translate.TranslateElement({ pageLanguage: "en", layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, "google_translate_element");
   }
 }
+
 const ALERT_FEED_URL = "https://script.google.com/macros/s/AKfycbyd_P6JatFvZOfsMuzO7y-B7Tobp83yqYnjfEOZZlbB8wviBCZMTqFabqjm27tHLbI/exec";
 
 async function loadLiveAlert() {
