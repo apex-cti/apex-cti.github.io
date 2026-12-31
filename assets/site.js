@@ -42,8 +42,7 @@ function googleTranslateElementInit() {
 const ALERT_FEED_URL = "https://script.google.com/macros/s/AKfycbyd_P6JatFvZOfsMuzO7y-B7Tobp83yqYnjfEOZZlbB8wviBCZMTqFabqjm27tHLbI/exec";
 
 async function loadLiveAlert() {
-  const bar = document.getElementById("topAlertBar");
-  if (!bar || !ALERT_FEED_URL.startsWith("http")) return;
+  if (!ALERT_FEED_URL.startsWith("http")) return;
 
   try {
     const res = await fetch(ALERT_FEED_URL, {
@@ -51,15 +50,31 @@ async function loadLiveAlert() {
       redirect: "follow",
       cache: "no-store"
     });
-    const text = await res.text();
-    const data = JSON.parse(text);
-    if (data.active && data.message) {
+    const data = JSON.parse(await res.text());
+
+    const bar = document.getElementById("topAlertBar");
+    if (bar && data.active && data.message) {
       bar.textContent = data.message;
       bar.style.background = "#dc2626";
       bar.style.color = "#ffffff";
+      bar.style.display = "block";
+    }
+
+    const newsBox = document.getElementById("liveNewsList");
+    if (newsBox && Array.isArray(data.news) && data.news.length > 0) {
+      newsBox.innerHTML = data.news
+        .map(item => `<p style="margin-bottom: 8px;"><strong>${item.title}:</strong> ${item.detail}</p>`)
+        .join("");
+    }
+
+    const eventsBox = document.getElementById("liveEventsList");
+    if (eventsBox && Array.isArray(data.events) && data.events.length > 0) {
+      eventsBox.innerHTML = data.events
+        .map(item => `<p style="margin-bottom: 6px;"><strong>${item.title}:</strong> ${item.detail}</p>`)
+        .join("");
     }
   } catch (err) {
-    console.error("Alert check failed:", err);
+    console.error("Sheet feed check failed:", err);
   }
 }
 
