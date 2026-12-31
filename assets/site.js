@@ -39,3 +39,23 @@ function googleTranslateElementInit() {
     new google.translate.TranslateElement({ pageLanguage: "en", layout: google.translate.TranslateElement.InlineLayout.SIMPLE }, "google_translate_element");
   }
 }
+const ALERT_FEED_URL = https://script.google.com/macros/s/AKfycbzzRWWr9KoZn20ln-rFWU3gLhGaLaTN7LZShyiyNpo8YEO7SceTDzw6xrOMnHju68k/exec;
+
+async function loadLiveAlert() {
+  const bar = document.getElementById("topAlertBar");
+  if (!bar || !ALERT_FEED_URL.startsWith("http")) return;
+
+  try {
+    const res = await fetch(ALERT_FEED_URL);
+    const data = await res.json();
+    if (data.active && data.message) {
+      bar.textContent = data.message;
+      bar.style.background = "#dc2626";
+      bar.style.color = "#ffffff";
+    }
+  } catch (err) {
+    console.error("Alert check skipped:", err);
+  }
+}
+
+document.addEventListener("DOMContentLoaded", loadLiveAlert);
