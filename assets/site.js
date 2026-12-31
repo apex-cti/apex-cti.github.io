@@ -45,6 +45,12 @@ const ALERT_FEED_URL = "https://script.google.com/macros/s/AKfycbyd_P6JatFvZOfsM
 async function loadLiveAlert() {
   if (!ALERT_FEED_URL.startsWith("http")) return;
 
+  const palette = {
+    red: { bg: "#dc2626", fg: "#ffffff" },
+    yellow: { bg: "#fef3c7", fg: "#92400e" },
+    blue: { bg: "#0284c7", fg: "#ffffff" }
+  };
+
   try {
     const res = await fetch(ALERT_FEED_URL, {
       method: "GET",
@@ -54,11 +60,13 @@ async function loadLiveAlert() {
     const data = JSON.parse(await res.text());
 
     const bar = document.getElementById("topAlertBar");
-    const list = Array.isArray(data.messages) ? data.messages : (data.message ? [data.message] : []);
-    if (bar && data.active && list.length > 0) {
-      bar.innerHTML = list.map(msg => `<div style="padding: 4px 0;">${msg}</div>`).join("");
-      bar.style.background = "#dc2626";
-      bar.style.color = "#ffffff";
+    const alerts = Array.isArray(data.alerts) ? data.alerts : [];
+    if (bar && data.active && alerts.length > 0) {
+      bar.style.padding = "0";
+      bar.innerHTML = alerts.map(a => {
+        const theme = palette[a.color] || palette.red;
+        return `<div style="background:${theme.bg};color:${theme.fg};padding:8px 16px;border-bottom:1px solid rgba(0,0,0,0.08);">${a.text}</div>`;
+      }).join("");
       bar.style.display = "block";
     }
 
