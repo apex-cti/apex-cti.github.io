@@ -46,15 +46,20 @@ async function loadLiveAlert() {
   if (!bar || !ALERT_FEED_URL.startsWith("http")) return;
 
   try {
-    const res = await fetch(ALERT_FEED_URL);
-    const data = await res.json();
+    const res = await fetch(ALERT_FEED_URL, {
+      method: "GET",
+      redirect: "follow",
+      cache: "no-store"
+    });
+    const text = await res.text();
+    const data = JSON.parse(text);
     if (data.active && data.message) {
       bar.textContent = data.message;
       bar.style.background = "#dc2626";
       bar.style.color = "#ffffff";
     }
   } catch (err) {
-    console.error("Alert check skipped:", err);
+    console.error("Alert check failed:", err);
   }
 }
 
