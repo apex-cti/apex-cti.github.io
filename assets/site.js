@@ -54,8 +54,9 @@ async function loadLiveAlert() {
     const data = JSON.parse(await res.text());
 
     const bar = document.getElementById("topAlertBar");
-    if (bar && data.active && data.message) {
-      bar.textContent = data.message;
+    const list = Array.isArray(data.messages) ? data.messages : (data.message ? [data.message] : []);
+    if (bar && data.active && list.length > 0) {
+      bar.innerHTML = list.map(msg => `<div style="padding: 4px 0;">${msg}</div>`).join("");
       bar.style.background = "#dc2626";
       bar.style.color = "#ffffff";
       bar.style.display = "block";
